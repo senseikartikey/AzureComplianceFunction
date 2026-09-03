@@ -1,6 +1,6 @@
 # Azure Compliance Function
 
-The scheduled cloud version of the [`Compliance-ETL`](https://github.com/senseikartikey/vehicle-compliance-etl)
+The scheduled cloud version of the [`vehicle-compliance-etl`](https://github.com/senseikartikey/vehicle-compliance-etl)
 pipeline, packaged as an **Azure Functions app (Python v2 programming model)**.
 
 A timer trigger runs `DailyComplianceETL` every day at **01:00 UTC** (`0 0 1 * * *`):
